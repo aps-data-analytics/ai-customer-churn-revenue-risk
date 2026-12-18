@@ -1,0 +1,17 @@
+,retained_mean,churned_mean,difference_pct
+tenure_months,20.3,17.16,-15.5
+seats,4.55,4.45,-2.2
+monthly_fee_inr,2919.31,2798.58,-4.1
+discount_pct,8.41,8.35,-0.7
+onboarding_completed,0.66,0.43,-34.8
+ai_feature_adopted,0.49,0.29,-40.8
+logins_last_30d,15.69,9.83,-37.3
+active_days_last_30d,13.24,8.65,-34.7
+features_used,7.47,5.24,-29.9
+integrations_count,2.61,2.51,-3.8
+usage_trend_pct,1.64,-6.9,-520.7
+days_since_last_login,13.88,18.7,34.7
+support_tickets_90d,1.34,1.8,34.3
+csat_score,3.99,3.65,-8.5
+payment_failures_6m,0.42,0.67,59.5
+nps_score,26.39,11.59,-56.1

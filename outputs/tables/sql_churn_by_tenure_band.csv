@@ -1,0 +1,6 @@
+tenure_band,customers,churn_rate_pct,avg_logins_30d
+0-3 months,226,35.0,12.8
+4-6 months,456,25.7,14.8
+7-12 months,1067,29.0,14.5
+13-24 months,1784,24.8,13.9
+25+ months,1467,18.4,14.6

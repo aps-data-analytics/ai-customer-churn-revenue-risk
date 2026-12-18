@@ -1,0 +1,9 @@
+segment,contract_type,customers,churn_rate_pct,total_mrr_inr,churned_mrr_inr
+Consumer,Annual,624,19.2,561982,110979
+Consumer,Monthly,1130,28.2,1005847,274715
+Enterprise,Annual,171,18.1,2084805,400191
+Enterprise,Monthly,227,29.1,2757098,798097
+Mid-Market,Annual,373,13.9,1328744,158660
+Mid-Market,Monthly,612,29.1,2124419,603557
+SMB,Annual,701,17.3,1764426,294924
+SMB,Monthly,1162,28.5,2822178,767545

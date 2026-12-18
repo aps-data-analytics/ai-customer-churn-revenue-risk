@@ -1,0 +1,6 @@
+acquisition_channel,customers,churn_rate_pct,avg_monthly_fee_inr,total_mrr_inr,avg_nps
+Paid Ads,1357,27.0,2961.0,4018629,21.8
+Social Media,750,25.1,2932.0,2199166,21.4
+Organic Search,1463,24.4,2793.0,4086832,23.1
+Referral,803,21.4,2839.0,2279839,23.3
+Partner,627,21.4,2975.0,1865033,25.2

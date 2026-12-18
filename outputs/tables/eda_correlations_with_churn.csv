@@ -1,0 +1,17 @@
+,correlation_with_churn
+days_since_last_login,0.288
+active_days_last_30d,-0.284
+logins_last_30d,-0.281
+features_used,-0.274
+csat_score,-0.238
+nps_score,-0.22
+onboarding_completed,-0.205
+usage_trend_pct,-0.185
+ai_feature_adopted,-0.177
+support_tickets_90d,0.129
+payment_failures_6m,0.126
+tenure_months,-0.105
+integrations_count,-0.026
+monthly_fee_inr,-0.014
+seats,-0.009
+discount_pct,-0.004

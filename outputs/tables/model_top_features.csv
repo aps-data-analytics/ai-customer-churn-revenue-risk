@@ -1,0 +1,16 @@
+,|Coefficient|
+cat__contract_type_Annual,0.6200572357883771
+num__onboarding_completed,0.32831671484422603
+num__payment_failures_6m,0.32827376795321916
+num__days_since_last_login,0.31724690271820755
+cat__segment_Consumer,0.30211778903370085
+num__tenure_months,0.2948341554559437
+cat__segment_Enterprise,0.27234459750473206
+cat__segment_SMB,0.2633018967840515
+num__support_tickets_90d,0.25450666820696916
+num__csat_score,0.237431266704623
+cat__region_South,0.2259339628493883
+num__active_days_last_30d,0.22286398558569936
+cat__acquisition_channel_Referral,0.2153946648119793
+cat__acquisition_channel_Partner,0.21362516416111027
+cat__plan_Basic,0.21355424237273063

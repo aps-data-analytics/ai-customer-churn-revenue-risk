@@ -1,0 +1,9 @@
+support_band,payment_status,customers,churn_rate_pct
+0 tickets,1+ payment failures,461,26.0
+0 tickets,No payment failure,990,16.4
+1-2 tickets,1+ payment failures,944,29.2
+1-2 tickets,No payment failure,1714,21.6
+3-4 tickets,1+ payment failures,205,32.7
+3-4 tickets,No payment failure,441,26.3
+5+ tickets,1+ payment failures,80,57.5
+5+ tickets,No payment failure,165,36.4

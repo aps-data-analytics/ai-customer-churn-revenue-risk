@@ -1,0 +1,5 @@
+segment,active_customers,annual_revenue_inr,expected_revenue_at_risk_inr,risk_share_pct
+Enterprise,301,43723380,8393388.0,19.2
+SMB,1411,42289620,7981358.0,18.9
+Mid-Market,755,32291352,6077621.0,18.8
+Consumer,1315,14185620,2624967.0,18.5

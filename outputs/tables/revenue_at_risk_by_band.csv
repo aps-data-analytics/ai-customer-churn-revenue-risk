@@ -1,0 +1,5 @@
+risk_band,customers,annual_revenue_inr,expected_revenue_at_risk_inr,avg_churn_probability
+Low,3001,105351912,13143272.0,0.12
+Medium,682,24251556,9924583.0,0.41
+High,93,2639700,1789186.0,0.67
+Critical,6,246804,220293.0,0.87
