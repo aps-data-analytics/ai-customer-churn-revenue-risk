@@ -1,0 +1,38 @@
+{
+  "data": "SYNTHETIC - generated for portfolio demonstration",
+  "customers": 5000,
+  "churn_rate": 0.2436,
+  "train_size": 4000,
+  "test_size": 1000,
+  "models_compared": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.795,
+      "precision": 0.6489,
+      "recall": 0.3484,
+      "f1": 0.4533,
+      "roc_auc": 0.8006
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.763,
+      "precision": 0.5148,
+      "recall": 0.5,
+      "f1": 0.5073,
+      "roc_auc": 0.7707
+    }
+  ],
+  "selected_model": "Logistic Regression",
+  "selected_model_test_metrics": {
+    "model": "Logistic Regression",
+    "accuracy": 0.795,
+    "precision": 0.6489,
+    "recall": 0.3484,
+    "f1": 0.4533,
+    "roc_auc": 0.8006
+  },
+  "active_customers_scored": 3782,
+  "active_annual_revenue_inr": 132489972,
+  "expected_annual_revenue_at_risk_inr": 25077334,
+  "high_or_critical_customers": 99
+}
